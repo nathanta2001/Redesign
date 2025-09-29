@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de Exercício - Mundo do Código</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .exercise-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+      .exercise-form-section .form-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .exercise-preview-section {
+        background-color: var(--content-bg);
+        padding: 30px;
+        border-radius: 8px;
+      }
+      .exercise-preview-section h2 {
+        margin-bottom: 15px;
+      }
+      .exercise-preview-section h3 {
+        margin-top: 20px;
+        margin-bottom: 10px;
+      }
+      .exercise-preview-section p,
+      .exercise-preview-section pre {
+        margin-bottom: 15px;
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <header class="main-header">
+      <a
+        href="dashboard.html"
+        class="logo"
+        aria-label="Mundo do Código - Página Inicial"
+        >&lt;/&gt; Mundo do Código</a
+      >
+      <nav class="main-nav">
+        <a href="cursos.html">Meus Cursos</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="cadastro-exercicio.html" aria-current="page">Exercícios</a>
+      </nav>
+      <button id="theme-toggle" class="btn" aria-label="Mudar tema">🌙</button>
+    </header>
+
+    <main class="main-container">
+      <h1 class="page-title" style="margin-bottom: 30px">
+        Cadastro de Exercício
+      </h1>
+
+      <div class="exercise-grid">
+        <section class="exercise-form-section">
+          <fieldset class="form-card">
+            <legend class="page-subtitle" style="padding: 0 10px">
+              FORMULÁRIO
+            </legend>
+            <form>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="ex-id"
+                    ><abbr title="Identificador">ID</abbr></label
+                  >
+                  <input type="text" id="ex-id" value="1" />
+                </div>
+                <div class="form-group">
+                  <label for="ex-difficulty">Dificuldade</label>
+                  <input type="text" id="ex-difficulty" value="D" />
+                </div>
+                <div class="form-group" style="grid-column: 1 / -1">
+                  <label for="ex-name">Nome</label>
+                  <input type="text" id="ex-name" value="Hello World" />
+                </div>
+                <div class="form-group">
+                  <label for="ex-slug">Slug</label>
+                  <input type="text" id="ex-slug" value="hello-world" />
+                </div>
+                <div class="form-group">
+                  <label for="ex-event">Evento</label>
+                  <input type="text" id="ex-event" value="wok" />
+                </div>
+                <div class="form-group" style="grid-column: 1 / -1">
+                  <label for="ex-description">Descrição</label>
+                  <textarea id="ex-description" rows="3">
+O programa deve imprimir uma linha contendo apenas "Hello world!"</textarea
+                  >
+                </div>
+              </div>
+              <div style="margin-top: 40px">
+                <button type="submit" class="btn btn-primary">Cadastrar</button>
+              </div>
+            </form>
+          </fieldset>
+        </section>
+
+        <section
+          class="exercise-preview-section"
+          aria-labelledby="preview-title"
+        >
+          <h2 id="preview-title">Olá mundo</h2>
+          <p>
+            Este é um clássico exercício de iniciação à linguagem de computação
+            usado por várias civilizações.
+          </p>
+          <h3>Entrada</h3>
+          <p>O programa não tem uma entrada ele apenas tem uma saída.</p>
+          <h3>Saída</h3>
+          <p>A saída deve ser apenas uma string contendo "Hello world!"</p>
+          <h3>Exemplos</h3>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,340 @@
+/* --- Reset Básico e Variáveis de Cor --- */
+:root {
+    --dark-blue-bg: #1A2035;
+    --content-bg: #212940;
+    --input-bg: #3B4259;
+    --text-primary: #FFFFFF;
+    --text-secondary: #CAD1F2;
+    --accent-green: #3DDC84;
+    --accent-blue: #4A90E2;
+    --border-color: #4A5573;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--dark-blue-bg);
+    color: var(--text-primary);
+    font-size: 100%;
+}
+
+a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+/* --- Cabeçalho e Navegação Principal --- */
+.main-header {
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--content-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-right: 50px;
+}
+
+.logo span {
+    color: var(--accent-blue);
+}
+
+.main-nav a {
+    
+    margin: 0 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--accent-green);
+}
+
+/* --- Container Principal --- */
+.main-container {
+    padding: 40px;
+}
+
+/* --- Estilos de Título --- */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-title {
+    font-size: 2rem;
+}
+
+.page-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* --- Formulários --- */
+.form-card {
+    background-color: var(--content-bg);
+    padding: 40px;
+    border-radius: 8px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: var(--input-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 12px;
+    color: var(--text-primary);
+    font-size: 1rem;
+}
+
+.form-group input::placeholder {
+    color: #8A93B0;
+}
+
+/* --- Botões --- */
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: opacity 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--accent-green);
+    color: #000;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-icon {
+    background-color: var(--accent-blue);
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.btn-back {
+    background-color: var(--input-bg);
+    color: white;
+    font-size: 1.5rem;
+    padding: 8px 12px;
+}
+
+
+/* --- Tela de Login Específica --- */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.login-form {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-form h1 {
+    margin-bottom: 10px;
+}
+.login-form p {
+    color: var(--text-secondary);
+    margin-bottom: 30px;
+}
+.login-form .form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+.login-form .btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* --- Tabela de Cursos --- */
+.content-card {
+    background-color: var(--content-bg);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.courses-table th, .courses-table td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.courses-table th {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.status-tag {
+    background-color: var(--accent-blue);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* --- Menu do Curso --- */
+.course-menu-layout {
+    display: flex;
+    gap: 30px;
+}
+.course-sidebar {
+    width: 300px;
+    flex-shrink: 0;
+}
+.course-content {
+    flex-grow: 1;
+    background-color: #EAEFF5;
+    border-radius: 8px;
+    min-height: 70vh;
+}
+.accordion-item summary {
+    padding: 15px;
+    cursor: pointer;
+    list-style: none; 
+    background-color: var(--content-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.accordion-item summary::after {
+    content: '▾';
+    font-size: 1.5rem;
+}
+.accordion-item[open] > summary {
+    background-color: #EAEFF5;
+    color: var(--dark-blue-bg);
+}
+
+.accordion-item[open] > summary::after {
+    content: '▴'; 
+}
+.accordion-content {
+    padding: 15px;
+    background-color: #EAEFF5;
+    color: var(--dark-blue-bg);
+    border-radius: 5px;
+}
+.accordion-content p {
+    margin-bottom: 5px;
+}
+.accordion-content p span {
+    color: #6c757d;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-blue);
+  outline-offset: 2px;
+  border-radius: 3px; 
+}
+
+[aria-current="page"] { color: var(--accent-green); font-weight: bold; }
+
+.logo, .logo:visited {
+    color: var(--text-primary); 
+    text-decoration: none;
+}
+
+body.light-mode {
+    --dark-blue-bg: #F0F2F5;       
+    --content-bg: #FFFFFF;         
+    --input-bg: #EAEFF5;           
+    --text-primary: #1A2035;       
+    --text-secondary: #5A6482;     
+    --border-color: #D1D9E6;       
+}
+
+body.light-mode .logo {
+    color: var(--text-primary);
+}
+
+#theme-toggle {
+    margin-left: auto; 
+    background-color: transparent;
+    border: 2px solid var(--border-color);
+    width: 45px;   
+    height: 45px; 
+    font-size: 1.5rem; 
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+body.light-mode #theme-toggle {
+    border-color: var(--border-color);
+}
+
+body.light-mode .accordion-item[open] > summary {
+    background-color: var(--input-bg); 
+    color: var(--text-primary);        
+}
+
+body.light-mode .accordion-content {
+    background-color: var(--input-bg);
+    color: var(--text-primary);
+}
+
+body.light-mode .courses-table th {
+    color: var(--text-secondary); 
+}
+
+.courses-table a, .courses-table a:visited {
+    color: var(--text-primary); 
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.courses-table a:hover {
+    text-decoration: underline; 
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu do Curso - Mundo do Código</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <a
+        href="dashboard.html"
+        class="logo"
+        aria-label="Mundo do Código - Página Inicial"
+        >&lt;/&gt; Mundo do Código</a
+      >
+      <nav class="main-nav">
+        <a href="cursos.html" aria-current="page">Meus Cursos</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="cadastro-exercicio.html">Exercícios</a>
+      </nav>
+      <button id="theme-toggle" class="btn" aria-label="Mudar tema">🌙</button>
+    </header>
+
+    <main class="main-container">
+      <h1 class="page-title" style="margin-bottom: 30px">Menu do curso</h1>
+
+      <div class="course-menu-layout">
+        <aside class="course-sidebar">
+          <nav aria-label="Menu de navegação do curso">
+            <details class="accordion-item">
+              <summary>Introdução</summary>
+            </details>
+            <details class="accordion-item" open>
+              <summary>Level 1: Introdução</summary>
+              <div class="accordion-content">
+                <p>Introdução</p>
+                <p><span>Fácil: Hello World</span></p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Level 1: Precedência d...</summary>
+            </details>
+            <details class="accordion-item">
+              <summary>Level 2: Entrada e Saí...</summary>
+            </details>
+          </nav>
+        </aside>
+
+        <section class="course-content" aria-labelledby="content-title">
+          <h2 id="content-title" style="padding: 20px; color: #333">
+            Conteúdo da Lição
+          </h2>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

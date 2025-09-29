@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Novo Curso - Mundo do Código</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <a
+        href="dashboard.html"
+        class="logo"
+        aria-label="Mundo do Código - Página Inicial"
+        >&lt;/&gt; Mundo do Código</a
+      >
+      <nav class="main-nav">
+        <a href="cursos.html">Meus Cursos</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="cadastro-exercicio.html">Exercícios</a>
+      </nav>
+      <button id="theme-toggle" class="btn" aria-label="Mudar tema">🌙</button>
+    </header>
+
+    <main class="main-container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Curso</h1>
+          <p class="page-subtitle">Novo Curso</p>
+        </div>
+        <a
+          href="cursos.html"
+          class="btn btn-back"
+          aria-label="Voltar para a lista de cursos"
+          >←</a
+        >
+      </div>
+
+      <div class="form-card">
+        <form>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="course-name">Nome</label>
+              <input
+                type="text"
+                id="course-name"
+                name="course-name"
+                value="Programação em C"
+              />
+            </div>
+            <div class="form-group">
+              <label for="course-professor">Professor</label>
+              <input
+                type="text"
+                id="course-professor"
+                name="course-professor"
+                value="Carlos Alencar"
+              />
+            </div>
+            <div class="form-group">
+              <label for="start-date">Data de Início</label>
+              <input
+                type="text"
+                id="start-date"
+                name="start-date"
+                value="03/03/2025"
+              />
+            </div>
+            <div class="form-group">
+              <label for="end-date">Data de Fim</label>
+              <input
+                type="text"
+                id="end-date"
+                name="end-date"
+                value="15/07/2025"
+              />
+            </div>
+            <div class="form-group">
+              <label for="course-status">Estado</label>
+              <input
+                type="text"
+                id="course-status"
+                name="course-status"
+                value="Público"
+              />
+            </div>
+            <div class="form-group">
+              <label for="course-affiliation">Afiliação</label>
+              <input
+                type="text"
+                id="course-affiliation"
+                name="course-affiliation"
+                value="Mundo do Código"
+              />
+            </div>
+          </div>
+          <div style="margin-top: 40px">
+            <a
+              href="cursos.html"
+              class="btn btn-primary"
+              style="text-decoration: none"
+              >Cadastrar</a
+            >
+          </div>
+        </form>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
